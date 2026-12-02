@@ -1,0 +1,14 @@
+{
+  "name": "rental-property-analyzer",
+  "version": "1.0.0",
+  "description": "Cap rate, cash-on-cash, DSCR and a 5-year projection for any rental deal.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/rental-property-analyzer/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

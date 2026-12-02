@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Cap rate, cash flow per month, cash on cash return and debt coverage (DSCR) on one screen",
+    "Canadian semi-annual mortgage compounding with a level monthly payment",
+    "Vacancy, maintenance and management allowances as shares of income",
+    "Five-year projection of income, cash flow, property value, loan balance and equity",
+    "Gross rent multiplier and a 1% rule check"
+  ],
+  "how": "Effective income is `(rent + other) x 12 x (1 - vacancy)`. NOI is effective income minus operating costs, and cap rate is `NOI / price`. Cash flow is `NOI - 12 x payment`, cash on cash is cash flow over the cash invested, and DSCR is `NOI / annual debt payments`. The payment uses the monthly rate `(1 + rate / 2)^(2/12) - 1`.",
+  "topics": ["rental-property", "real-estate", "cap-rate", "personal-finance", "canada"]
+}
